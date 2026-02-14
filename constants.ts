@@ -1,0 +1,87 @@
+import { MenuCategory, MenuItem } from './types';
+
+export const MENU_ITEMS: MenuItem[] = [
+  {
+    id: '1',
+    name: '自家製ドリップコーヒー',
+    nameEn: 'House Blend Drip',
+    description: '深みのあるコクと華やかな香りが特徴のオリジナルブレンド。',
+    price: 650,
+    category: MenuCategory.COFFEE,
+    imageUrl: 'https://picsum.photos/id/1060/800/600',
+    isRecommended: true,
+  },
+  {
+    id: '2',
+    name: 'カフェラテ',
+    nameEn: 'Caffè Latte',
+    description: '濃厚なエスプレッソとシルキーなスチームミルクのハーモニー。',
+    price: 700,
+    category: MenuCategory.COFFEE,
+    imageUrl: 'https://picsum.photos/id/63/800/600',
+  },
+  {
+    id: '3',
+    name: 'アールグレイ',
+    nameEn: 'Earl Grey',
+    description: 'ベルガモットの香りが広がる、リラックスタイムに最適な紅茶。',
+    price: 600,
+    category: MenuCategory.TEA,
+    imageUrl: 'https://picsum.photos/id/225/800/600',
+  },
+  {
+    id: '4',
+    name: '抹茶ラテ',
+    nameEn: 'Matcha Latte',
+    description: '京都宇治の抹茶を贅沢に使用した、ほろ苦く甘い一杯。',
+    price: 750,
+    category: MenuCategory.TEA,
+    imageUrl: 'https://picsum.photos/id/431/800/600',
+  },
+  {
+    id: '5',
+    name: 'クラシックプリン',
+    nameEn: 'Classic Custard Pudding',
+    description: '固めの食感とビターなカラメルソースが懐かしい味わい。',
+    price: 550,
+    category: MenuCategory.SWEETS,
+    imageUrl: 'https://picsum.photos/id/292/800/600',
+    isRecommended: true,
+  },
+  {
+    id: '6',
+    name: '季節のフルーツタルト',
+    nameEn: 'Seasonal Fruit Tart',
+    description: '旬のフルーツをふんだんに使った、見た目も鮮やかなタルト。',
+    price: 850,
+    category: MenuCategory.SWEETS,
+    imageUrl: 'https://picsum.photos/id/102/800/600',
+  },
+  {
+    id: '7',
+    name: 'アボカドトースト',
+    nameEn: 'Avocado Toast',
+    description: '全粒粉パンにクリーミーなアボカドとポーチドエッグをのせて。',
+    price: 1100,
+    category: MenuCategory.FOOD,
+    imageUrl: 'https://picsum.photos/id/493/800/600',
+  },
+  {
+    id: '8',
+    name: 'クロックムッシュ',
+    nameEn: 'Croque Monsieur',
+    description: 'とろけるチーズとベシャメルソースの温かいサンドイッチ。',
+    price: 950,
+    category: MenuCategory.FOOD,
+    imageUrl: 'https://picsum.photos/id/835/800/600',
+  },
+];
+
+export const GALLERY_IMAGES = [
+  'https://picsum.photos/id/425/600/600',
+  'https://picsum.photos/id/338/600/800', // Portrait
+  'https://picsum.photos/id/431/800/600',
+  'https://picsum.photos/id/225/600/600',
+  'https://picsum.photos/id/63/600/600',
+  'https://picsum.photos/id/251/800/500',
+];
